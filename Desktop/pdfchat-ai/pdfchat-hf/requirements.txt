@@ -1,0 +1,17 @@
+unstructured[all-docs]
+langchain
+langchain-core
+langchain-community
+langchain-chroma
+langchain-huggingface
+sentence-transformers
+groq
+gradio
+chromadb
+python-dotenv
+# Required by unstructured for PDF processing
+pdfminer.six
+pillow
+pdf2image
+pytesseract
+ 
