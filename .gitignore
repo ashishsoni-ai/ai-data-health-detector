@@ -1,12 +1,11 @@
-﻿backend/venv/
-backend/.env
-backend/__pycache__/
-backend/**/__pycache__/
+﻿opslens/frontend/node_modules/
+opslens/frontend/dist/
+opslens/backend/venv/
+opslens/backend/.env
+opslens/backend/__pycache__/
 **/__pycache__/
 *.pyc
 *.pyo
-frontend/node_modules/
-frontend/dist/
 .DS_Store
 Thumbs.db
 *.log
